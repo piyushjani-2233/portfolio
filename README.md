@@ -1,27 +1,30 @@
-# 🚀 3D Landing Page
+# 🎨 Framer-Style Landing Page
 
-A stunning, modern 3D landing page built with **Next.js**, **GSAP (GreenSock Animation Platform)**, and **TailwindCSS**. Features smooth scroll-triggered animations, parallax effects, and interactive 3D card transformations.
+A premium, production-ready landing page with **Framer-inspired design aesthetics** built using **Next.js**, **GSAP**, and **TailwindCSS**. Features sophisticated animations, clean minimalist design, and modern UI patterns.
 
 ## ✨ Features
 
-- **🎭 3D Animations**: Smooth GSAP-powered animations including:
-  - 3D text entrance effects with perspective transforms
-  - Scroll-triggered card reveals with 3D rotation
+- **🎭 Framer-Style Animations**: Professional GSAP-powered animations including:
+  - Staggered word animations with 3D perspective
+  - Smooth scroll-triggered reveals
+  - Spring-like transitions and hover effects
   - Parallax scrolling effects
-  - Interactive hover animations with 3D tilt
-  - Floating background elements
+  - Scale and fade animations with back easing
 
-- **🎨 Modern Design**:
-  - Beautiful gradient backgrounds
-  - Glass-morphism effects on cards
+- **🎨 Modern Framer Design**:
+  - Clean white background with strategic color accents
+  - Beautiful gradient text effects
+  - Bento grid layout for features
+  - Glass-morphism navigation bar with backdrop blur
+  - Professional typography and spacing
+  - Mock browser window showcase
   - Responsive layout (mobile to desktop)
-  - Smooth transitions and hover states
 
 - **⚡ Performance**:
   - Server-side rendering with Next.js
-  - Optimized animations with GSAP
+  - Optimized GSAP animations (60fps)
   - Fast page loads
-  - Smooth 60fps animations
+  - Smooth scrolling experience
 
 ## 🛠️ Tech Stack
 
