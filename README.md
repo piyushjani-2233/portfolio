@@ -100,22 +100,44 @@ yarn start
    - Product, Company, Resources sections
    - Social proof and branding
 
-## 🎬 GSAP Animations
+## 🎬 GSAP Animations (Framer-Style)
 
-The project uses several GSAP techniques:
+The project implements Framer-inspired animation patterns using GSAP:
 
-- **ScrollTrigger**: Animations triggered by scroll position
-- **3D Transforms**: rotationX, rotationY with perspective
-- **Parallax**: Different scroll speeds for depth
-- **Yoyo Effects**: Repeating back-and-forth animations
-- **Ease Functions**: power4.out, back.out for smooth motion
+- **Staggered Animations**: Word-by-word reveals with timing offsets
+- **3D Transforms**: rotationX with perspective for depth
+- **ScrollTrigger**: Animations triggered at precise scroll positions
+- **Spring-like Easing**: back.out and power3/power4 for natural motion
+- **Scale Animations**: Growth effects for emphasis
+- **Opacity Fades**: Smooth visibility transitions
+- **Parallax Effects**: Different scroll speeds for hero elements
+- **Hover Interactions**: Smooth transitions on card hovers
 
-## 🎨 Color Scheme
+## 🎨 Design System
 
-- Primary: Purple (#A855F7 - #EC4899)
-- Background: Dark slate gradient
-- Accents: Blue, pink, cyan
-- Text: White with gray variations
+**Colors:**
+- Primary: Blue (#2563EB)
+- Accent: Purple to Pink gradients
+- Background: Clean white (#FFFFFF)
+- Text: Gray scale (900, 600, 400)
+- Dark sections: Gray 900 (#111827)
+
+**Typography:**
+- Large headlines: 6xl to 8xl (72px - 96px)
+- Body text: xl to 2xl (20px - 24px)
+- Clean sans-serif font stack
+- Medium to bold weights
+
+**Spacing:**
+- Generous whitespace throughout
+- Section padding: 24-32 (96px - 128px)
+- Card padding: 8-12 (32px - 48px)
+
+**Effects:**
+- Backdrop blur for navigation
+- Subtle shadows and borders
+- Rounded corners (lg, xl, 2xl, 3xl, full)
+- Gradient text with bg-clip-text
 
 ## 📱 Responsive Design
 
