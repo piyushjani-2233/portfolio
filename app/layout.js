@@ -1,16 +1,14 @@
 import './globals.css'
 
 export const metadata = {
-  title: 'Next.js MongoDB Template',
-  description: 'A simple template with App Router, MongoDB, and shadcn/ui',
+  title: '3D Landing Page - Next.js + GSAP',
+  description: 'A stunning 3D landing page built with Next.js, GSAP, and TailwindCSS',
 }
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   )
 }
